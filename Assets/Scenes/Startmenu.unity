@@ -2240,7 +2240,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.000029517, y: -367}
+  m_AnchoredPosition: {x: 0.000029517, y: -211}
   m_SizeDelta: {x: 608.275, y: 114.0516}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1720612079
@@ -2629,7 +2629,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -211}
+  m_AnchoredPosition: {x: 0, y: -367}
   m_SizeDelta: {x: 608.275, y: 114.0516}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1824886477
@@ -2784,7 +2784,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 607.1072, y: 113.34117}
+  m_Size: {x: 607, y: 113.34117}
   m_EdgeRadius: 0
 --- !u!50 &1824886482
 Rigidbody2D:
