@@ -10,7 +10,8 @@ public class EnemyMovemnt : MonoBehaviour
     public TagHandle Player;
     public float disableDuration = 0.3f;   
     private bool isAgentDisabled = false;
-
+    public bool canFlip;
+    public Transform toFlip;
     [SerializeField] private Animator animator;
 
     void Start()
@@ -23,18 +24,19 @@ public class EnemyMovemnt : MonoBehaviour
         players = GameObject.FindGameObjectsWithTag("Player");
     }
     void Update()
-    {
-        if (isAgentDisabled) return;
-        GameObject targetPlayer = GetClosestPlayer();
-        if (targetPlayer != null)
-        {
-            chaser.SetDestination(targetPlayer.transform.position);
-            FlipSprite(targetPlayer.transform.position);
-            if (animator != null)
+    {   
+            if (isAgentDisabled) return;
+            GameObject targetPlayer = GetClosestPlayer();
+            if (targetPlayer != null)
             {
-                animator.SetTrigger("startHover");
-            }
-        }
+                    chaser.SetDestination(targetPlayer.transform.position);
+                    FlipSprite(targetPlayer.transform.position);
+                    if (animator != null)
+                    {
+                        animator.SetTrigger("startHover");
+                    }
+                   
+            }      
     }
 
     public IEnumerator DisableAgentRoutine()
@@ -70,13 +72,27 @@ public class EnemyMovemnt : MonoBehaviour
     }
     void FlipSprite(Vector3 targetPosition)
     {
-        if (targetPosition.x > transform.position.x)
+        if (toFlip == null)
         {
-            transform.localScale = new Vector3(Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
+            if (targetPosition.x > transform.position.x)
+            {
+                transform.localScale = new Vector3(Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
+            }
+            else if (targetPosition.x < transform.position.x)
+            {
+                transform.localScale = new Vector3(-Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
+            }
         }
-        else if (targetPosition.x < transform.position.x)
+       else
         {
-            transform.localScale = new Vector3(-Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
+            if (targetPosition.x > transform.position.x)
+            {
+                toFlip.localScale = new Vector3(Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
+            }
+            else if (targetPosition.x < transform.position.x)
+            {
+                toFlip.localScale = new Vector3(-Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
+            }
         }
     }
 }
