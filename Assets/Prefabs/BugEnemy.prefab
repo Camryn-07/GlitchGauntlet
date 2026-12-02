@@ -208,6 +208,7 @@ MonoBehaviour:
   - {fileID: 0}
   speed: 4
   disableDuration: 0.3
+  canFlip: 1
   animator: {fileID: 0}
 --- !u!195 &6711608661254217547
 NavMeshAgent:
