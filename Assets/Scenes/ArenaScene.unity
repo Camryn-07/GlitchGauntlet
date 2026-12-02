@@ -140152,6 +140152,14 @@ PrefabInstance:
       propertyPath: m_SizeDelta.y
       value: 114.0516
       objectReference: {fileID: 0}
+    - target: {fileID: 8587176003961707754, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 8587176003961707754, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 50
+      objectReference: {fileID: 0}
     - target: {fileID: 8721218158498881217, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_Layer
       value: 5
