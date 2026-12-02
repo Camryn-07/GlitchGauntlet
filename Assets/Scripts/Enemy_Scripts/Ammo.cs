@@ -5,6 +5,6 @@ public class Ammo : MonoBehaviour
 {
     private void Awake()
     {
-        Destroy(gameObject, 5f);
+        Destroy(gameObject, 1f);
     }
 }

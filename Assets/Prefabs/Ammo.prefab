@@ -230,7 +230,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 217118252937236647}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 85791b54a7e3ae94b8e42c84958381ea, type: 3}
   m_Name: 
@@ -249,7 +249,8 @@ MonoBehaviour:
   scorePerHit: 0
   scoreOnDeath: 0
   flashMaterial: {fileID: 0}
-  scoreLost: -25
+  baseMaterial: {fileID: 0}
+  scoreLost: -10
   flashTime: 0
   spriteFlashPlayer: 0
   deathParticles: {fileID: 0}
