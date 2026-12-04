@@ -673,6 +673,7 @@ MonoBehaviour:
   spriteFlashPlayer: 0
   deathParticles: {fileID: 7975765184272471805, guid: 342f5b858421f194eaf019d36d83b484, type: 3}
   flashing: 0
+  theSkin: {fileID: 5856322942557825165}
 --- !u!114 &7975114136054503538
 MonoBehaviour:
   m_ObjectHideFlags: 0
