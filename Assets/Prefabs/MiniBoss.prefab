@@ -206,7 +206,7 @@ SpriteRenderer:
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2382390321909233758, guid: 38fa0c433c4292e4bbefba117d1bd7d9, type: 3}
   m_Color: {r: 1, g: 0.827044, b: 0.9641432, a: 1}
-  m_FlipX: 0
+  m_FlipX: 1
   m_FlipY: 0
   m_DrawMode: 0
   m_Size: {x: 5.8333335, y: 5.8333335}
