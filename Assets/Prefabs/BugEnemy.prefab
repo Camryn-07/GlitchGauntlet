@@ -209,6 +209,7 @@ MonoBehaviour:
   speed: 4
   disableDuration: 0.3
   canFlip: 1
+  toFlip: {fileID: 0}
   animator: {fileID: 0}
 --- !u!195 &6711608661254217547
 NavMeshAgent:
@@ -264,6 +265,7 @@ MonoBehaviour:
   spriteFlashPlayer: 0
   deathParticles: {fileID: 7975765184272471805, guid: 342f5b858421f194eaf019d36d83b484, type: 3}
   flashing: 0
+  theSkin: {fileID: 6406451646149866708}
 --- !u!114 &1735590813975065837
 MonoBehaviour:
   m_ObjectHideFlags: 0
