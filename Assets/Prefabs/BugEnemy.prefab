@@ -211,7 +211,9 @@ MonoBehaviour:
   disableDuration: 0.3
   canFlip: 1
   toFlip: {fileID: 0}
-  animator: {fileID: 0}
+  animator: {fileID: 1686228924977704465}
+  isBug: 1
+  biteDistance: 2
 --- !u!195 &6711608661254217547
 NavMeshAgent:
   m_ObjectHideFlags: 0
