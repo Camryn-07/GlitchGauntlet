@@ -36,7 +36,7 @@ public class TargetScript : MonoBehaviour
     [SerializeField] private bool spriteFlashPlayer;
     [SerializeField] private GameObject deathParticles;
     [SerializeField] private bool flashing;
-    private GameObject theSkin;
+    [SerializeField] private GameObject theSkin;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -48,7 +48,6 @@ public class TargetScript : MonoBehaviour
         }
         else if (spriteFlashPlayer == true)
         {
-            theSkin = gameObject.GetComponent<PlayerControler>().theSkin;
             theSkin.GetComponent<SpriteRenderer>().material = baseMaterial;
         }
         
@@ -229,7 +228,6 @@ public class TargetScript : MonoBehaviour
         {
             flashing = true;
             Debug.Log("spriteFlashPlayer True!!");
-            theSkin = gameObject.GetComponent<PlayerControler>().theSkin;
             tempMatStore = theSkin.GetComponent<SpriteRenderer>().material;
             theSkin.GetComponent<SpriteRenderer>().material = flashMaterial;
             await Task.Delay(flashTime);
