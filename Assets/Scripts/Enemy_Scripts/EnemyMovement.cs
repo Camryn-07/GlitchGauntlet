@@ -12,7 +12,10 @@ public class EnemyMovemnt : MonoBehaviour
     private bool isAgentDisabled = false;
     public bool canFlip;
     public Transform toFlip;
+
     [SerializeField] private Animator animator;
+    [SerializeField] private bool isBug;
+    [SerializeField] private float biteDistance;
 
     void Start()
     {
@@ -65,6 +68,18 @@ public class EnemyMovemnt : MonoBehaviour
             {
                 minDistance = distance;
                 player = p;
+            }
+
+            if (isBug)
+            {
+                if (distance < biteDistance)
+                {
+                    animator.SetBool("attack", true);
+                }
+                else
+                {
+                    animator.SetBool("attack", false);
+                }
             }
         }
 
