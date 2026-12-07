@@ -89,6 +89,9 @@ public class PlayerControler : MonoBehaviour
                 theSkin.transform.rotation = Quaternion.Euler(0f, 0f, 0);
             }
         }
+        if(GetComponent<TargetScript>().isStunned == true){
+        playerMovement = Vector2.zero;
+        }
         lastPosition = transform.position;
     }
 
