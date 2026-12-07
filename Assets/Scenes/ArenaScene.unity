@@ -144116,6 +144116,10 @@ PrefabInstance:
       propertyPath: Loop
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 6525650675483912988, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: Loop
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7307036836848150006, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_IsActive
       value: 0
