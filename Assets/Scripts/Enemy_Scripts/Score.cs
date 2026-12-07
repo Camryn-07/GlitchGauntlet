@@ -12,6 +12,7 @@ public class Score : MonoBehaviour
     public TMP_Text P1ScoreText;
     public TMP_Text P2ScoreText;
     public float countdown;
+    [SerializeField] private float bossSpawnTime;
     public TMP_Text countdownText;
     public GameObject Boss;
     public bool bossSpawn;
@@ -51,7 +52,7 @@ public class Score : MonoBehaviour
             yield return new WaitForSeconds(1f);
             countdown -= 1f;
 
-            if (countdown == 30 && !cutsceneTriggered)
+            if (countdown == bossSpawnTime && !cutsceneTriggered)
             {
                 cutsceneTriggered = true;
                 SpawnBoss();

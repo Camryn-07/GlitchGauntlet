@@ -144082,7 +144082,7 @@ PrefabInstance:
       objectReference: {fileID: 276968396}
     - target: {fileID: 4232192920775348094, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: countdown
-      value: 40
+      value: 120
       objectReference: {fileID: 0}
     - target: {fileID: 4232192920775348094, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: bossCamera
@@ -144107,6 +144107,14 @@ PrefabInstance:
     - target: {fileID: 5807931356543218664, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_TagString
       value: Button
+      objectReference: {fileID: 0}
+    - target: {fileID: 5856806651363959954, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: Loop
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6434306390857229478, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: Loop
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7307036836848150006, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_IsActive

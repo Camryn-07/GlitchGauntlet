@@ -3429,6 +3429,10 @@ PrefabInstance:
       propertyPath: countdown
       value: 120
       objectReference: {fileID: 0}
+    - target: {fileID: 4908695141997031351, guid: 5a8bce89da6e29c438336114a42ace6d, type: 3}
+      propertyPath: bossSpawnTime
+      value: 60
+      objectReference: {fileID: 0}
     - target: {fileID: 5591274111044920444, guid: 5a8bce89da6e29c438336114a42ace6d, type: 3}
       propertyPath: m_IsActive
       value: 0
