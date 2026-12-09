@@ -212,6 +212,14 @@ public class TargetScript : MonoBehaviour
             triggerObject.gameObject.GetComponent<WallTriggerer>().summonWall();
         }
     }
+    void OnTriggerStay2D(Collider2D triggerObject)
+    {
+        if (triggerObject.gameObject.CompareTag("WallTrigger") && triggerObject.gameObject.GetComponent<WallTriggerer>().hasSummoned == false && gameObject.CompareTag("Player") && triggerObject.gameObject.GetComponent<WallTriggerer>().resummonWallBool == true)
+        {
+            triggerObject.gameObject.GetComponent<WallTriggerer>().summonWall();
+            triggerObject.gameObject.GetComponent<WallTriggerer>().resummonWallBool = false;
+        }
+    }
     public async Task TempFlash()
     {
 
