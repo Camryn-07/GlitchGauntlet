@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class CampZone2D : MonoBehaviour
@@ -7,10 +8,13 @@ public class CampZone2D : MonoBehaviour
     private GameObject enemyPrefab;
     [SerializeField] private GameObject[] enemyInCamp;
     public GameObject circleEnemy;
-    public float respawnDelay = 5f;
+    public float respawnDelay = 10f;
     private GameObject randomUpgrades;
     private System.Collections.Generic.List<Vector3> localSpawnPositions = new System.Collections.Generic.List<Vector3>();
     private bool isRespawning = false;
+    [SerializeField] private GameObject warningSpawn; 
+    [SerializeField] private float warningDuration = 1.5f; 
+
 
     private void Start()
     {
@@ -46,21 +50,45 @@ public class CampZone2D : MonoBehaviour
         }
         StartCoroutine(RespawnCampTimer());
     }
-  
     private IEnumerator RespawnCampTimer()
     {
-        yield return new WaitForSeconds(respawnDelay);
+        float initialWait = Mathf.Max(0f, respawnDelay - warningDuration);
+        yield return new WaitForSeconds(initialWait);
+
+        List<GameObject> activeWarnings = new List<GameObject>();
+
+        if (warningSpawn != null && respawnDelay <= 5)
+        {
+            foreach (Vector3 localPos in localSpawnPositions)
+            {
+                GameObject warning = Instantiate(warningSpawn, transform);
+                warning.transform.localPosition = localPos;
+                activeWarnings.Add(warning);
+            }
+        }
+
+        yield return new WaitForSeconds(Mathf.Min(respawnDelay, warningDuration));
+
+        foreach (GameObject warning in activeWarnings)
+        {
+            if (warning != null) Destroy(warning);
+        }
+
         foreach (Vector3 localPos in localSpawnPositions)
         {
             int enemyList = UnityEngine.Random.Range(0, enemyInCamp.Length);
             enemyPrefab = enemyInCamp[enemyList];
-            if (enemyPrefab != null)
+            if (respawnDelay <= 5)
             {
-                GameObject newEnemy = Instantiate(enemyPrefab,transform);
-                newEnemy.transform.localPosition = localPos;
-                newEnemy.GetComponent<UnityEngine.AI.NavMeshAgent>().Warp(newEnemy.transform.position);
+                if (enemyPrefab != null)
+                {
+                    GameObject newEnemy = Instantiate(enemyPrefab, transform);
+                    newEnemy.transform.localPosition = localPos;
+                    newEnemy.GetComponent<UnityEngine.AI.NavMeshAgent>().Warp(newEnemy.transform.position);
+                }
             }
         }
-            isRespawning = false;
+        isRespawning = false;
     }
+  
 }
