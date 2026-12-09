@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 8756815806383806758}
   - component: {fileID: 3169434479025845510}
   - component: {fileID: 6297181875661213794}
+  - component: {fileID: 4622772458905196032}
   m_Layer: 0
   m_Name: hover
   m_TagString: Untagged
@@ -82,9 +83,9 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7775415543280549194, guid: a6385d32a040fe041b412d1933d4d962, type: 3}
+  m_Sprite: {fileID: 21300000, guid: c65607ac9aba6d2468802cec7d57750d, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_FlipX: 0
+  m_FlipX: 1
   m_FlipY: 0
   m_DrawMode: 0
   m_Size: {x: 4.375, y: 4.375}
@@ -102,7 +103,7 @@ Animator:
   m_GameObject: {fileID: 875252092620646955}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 9b3d06392c4fe7e4685e82ef63e95f1b, type: 2}
+  m_Controller: {fileID: 9100000, guid: a88efdbdfbb543646b81645b32a0fab6, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -114,6 +115,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &4622772458905196032
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 875252092620646955}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c616836c464dc648832e460b110cb69, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossHoverRemote
+  animator: {fileID: 6297181875661213794}
 --- !u!1 &7376751030278011151
 GameObject:
   m_ObjectHideFlags: 0
@@ -287,17 +301,18 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: -0.43281078, y: 1.0432944}
-      - {x: -0.2934596, y: 0.78596646}
-      - {x: 0.4620184, y: 0.18417534}
-      - {x: -0.34219837, y: -0.086367264}
-      - {x: -1.9169147, y: -0.76001984}
-      - {x: -1.9202142, y: -1.2471464}
-      - {x: 1.4888899, y: -1.3133485}
-      - {x: 2.0706456, y: -0.5733204}
-      - {x: 1.6914972, y: -0.37886593}
-      - {x: 1.0913382, y: 0.20658067}
-      - {x: -0.21536717, y: 1.256603}
+    - - {x: -1.3859929, y: -0.16891539}
+      - {x: -1.7666138, y: -0.40722728}
+      - {x: -1.8267429, y: -0.8948808}
+      - {x: -1.3284681, y: -1.3399354}
+      - {x: -0.7037003, y: -1.4099063}
+      - {x: 1.1533364, y: -1.4046438}
+      - {x: 1.8498172, y: -1.2756193}
+      - {x: 2.1091316, y: -1.1935172}
+      - {x: 2.1719573, y: -0.7747797}
+      - {x: 0.86473274, y: -0.14171731}
+      - {x: 0.7053006, y: 0.050409436}
+      - {x: 0.4037679, y: -0.15997073}
   m_UseDelaunayMesh: 1
 --- !u!114 &7065642123875843812
 MonoBehaviour:
@@ -370,6 +385,9 @@ MonoBehaviour:
   canFlip: 1
   toFlip: {fileID: 0}
   animator: {fileID: 5286672847915486192}
+  isBug: 0
+  biteDistance: 0
+  hoverRemote: {fileID: 4622772458905196032}
 --- !u!195 &-2110219057814122727
 NavMeshAgent:
   m_ObjectHideFlags: 0
