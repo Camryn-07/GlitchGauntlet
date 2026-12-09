@@ -14,6 +14,8 @@ public class CampZone2D : MonoBehaviour
     private bool isRespawning = false;
     [SerializeField] private GameObject warningSpawn; 
     [SerializeField] private float warningDuration = 1.5f; 
+    [SerializeField] private WallTriggerer WT;
+    [SerializeField] private WallTriggerer WT2;
 
 
     private void Start()
@@ -37,7 +39,14 @@ public class CampZone2D : MonoBehaviour
     }
     private void TriggerCampCleared()
     {
-
+        if(WT.summonedWall != null){
+            Destroy(WT.summonedWall);
+            WT.wallGraphic.SetActive(false);
+        }
+        if(WT2.summonedWall != null){
+            Destroy(WT2.summonedWall);
+            WT2.wallGraphic.SetActive(false);
+        }
         if (upgrades != null && upgrades.Length > 0)
         {
             int randomIndex = UnityEngine.Random.Range(0, upgrades.Length);
@@ -65,6 +74,7 @@ public class CampZone2D : MonoBehaviour
                 warning.transform.localPosition = localPos;
                 activeWarnings.Add(warning);
             }
+            WT.summonWarningWall();
         }
 
         yield return new WaitForSeconds(Mathf.Min(respawnDelay, warningDuration));
@@ -73,7 +83,7 @@ public class CampZone2D : MonoBehaviour
         {
             if (warning != null) Destroy(warning);
         }
-
+            WT.desummonWarningWall();
         foreach (Vector3 localPos in localSpawnPositions)
         {
             int enemyList = UnityEngine.Random.Range(0, enemyInCamp.Length);
@@ -89,6 +99,8 @@ public class CampZone2D : MonoBehaviour
             }
         }
         isRespawning = false;
+        WT.resummonWall();
+        WT2.resummonWall();
     }
   
 }
