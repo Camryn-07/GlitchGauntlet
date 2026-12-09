@@ -108,13 +108,13 @@ public class Score : MonoBehaviour
     {
         scoreP1 += change;
         scoreP1 = Mathf.Clamp(scoreP1 + change, 0, 99999999);
-        P1ScoreText.text = "Player1:" + scoreP1;
+        P1ScoreText.text = "Player 1: " + scoreP1;
     }
     public void ChangeP2Score(int change)
     {
         scoreP2 += change;
         scoreP2 = Mathf.Clamp(scoreP2 + change, 0, 99999999);
-        P2ScoreText.text = "Player2:" + scoreP2;
+        P2ScoreText.text = "Player 2: " + scoreP2;
     }
     private void Pause(bool pause)
     {

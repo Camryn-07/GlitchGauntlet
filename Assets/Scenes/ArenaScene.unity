@@ -143331,37 +143331,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 959326301932259319, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
   m_PrefabInstance: {fileID: 1083107823756270559}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1944230309
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1944230310}
-  m_Layer: 0
-  m_Name: AudioManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1944230310
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1944230309}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -9.13903, y: 2.52187, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1946563576
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -144116,6 +144085,18 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -295
       objectReference: {fileID: 0}
+    - target: {fileID: 2299259098857354676, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 230
+      objectReference: {fileID: 0}
+    - target: {fileID: 2299259098857354676, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 2299259098857354676, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -10
+      objectReference: {fileID: 0}
     - target: {fileID: 2452703641778456775, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_Layer
       value: 5
@@ -144207,6 +144188,14 @@ PrefabInstance:
     - target: {fileID: 4687919340211077933, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_hasFontAssetChanged
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4798862471735722527, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_text
+      value: 'Player 2: 0'
+      objectReference: {fileID: 0}
+    - target: {fileID: 4798862471735722527, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_fontSize
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 4866086236350724893, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_SizeDelta.x
@@ -144414,6 +144403,14 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -2510476293373519475, guid: aa34e834e02c2ed4fb2a0be3b39f2810, type: 3}
+    - target: {fileID: 8522153147119987335, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_text
+      value: 'Player 1: 0'
+      objectReference: {fileID: 0}
+    - target: {fileID: 8522153147119987335, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_fontSize
+      value: 30
+      objectReference: {fileID: 0}
     - target: {fileID: 8587176003961707754, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_SizeDelta.x
       value: 50
@@ -144485,6 +144482,14 @@ PrefabInstance:
     - target: {fileID: 8777638208622715122, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_hasFontAssetChanged
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8900937220684616151, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 230
+      objectReference: {fileID: 0}
+    - target: {fileID: 8900937220684616151, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -10
       objectReference: {fileID: 0}
     - target: {fileID: 9007207404193490458, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_Name
@@ -154864,4 +154869,3 @@ SceneRoots:
   - {fileID: 1299113718}
   - {fileID: 2620764424314726491}
   - {fileID: 1507637981}
-  - {fileID: 1944230310}
