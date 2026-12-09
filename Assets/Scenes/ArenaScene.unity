@@ -144181,6 +144181,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 321270986}
     - target: {fileID: 4232192920775348094, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: bossSpawnTime
+      value: 60
+      objectReference: {fileID: 0}
+    - target: {fileID: 4232192920775348094, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: player1Camera
       value: 
       objectReference: {fileID: 549782541}
