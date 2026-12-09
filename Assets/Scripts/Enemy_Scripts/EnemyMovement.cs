@@ -16,7 +16,7 @@ public class EnemyMovemnt : MonoBehaviour
     [SerializeField] private Animator animator;
     [SerializeField] private bool isBug;
     [SerializeField] private float biteDistance;
-    [SerializeField] private BossHoverRemote hoverRemote;
+    //[SerializeField] private BossHoverRemote hoverRemote;
 
     void Start()
     {
@@ -35,13 +35,13 @@ public class EnemyMovemnt : MonoBehaviour
             {
                     chaser.SetDestination(targetPlayer.transform.position);
                     FlipSprite(targetPlayer.transform.position);
-                    if (animator != null)
-                    {
-                        if (!isBug)
-                        {
-                            //hoverRemote.startHover();
-                        }
-                    }
+                    //if (animator != null)
+                    //{
+                    //    if (!isBug)
+                    //    {
+                    //        hoverRemote.startHover();
+                    //    }
+                    //}
                    
             }      
     }
