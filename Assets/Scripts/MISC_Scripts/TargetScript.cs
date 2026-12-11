@@ -178,6 +178,8 @@ public class TargetScript : MonoBehaviour
             }
         }
     }
+
+
     void OnTriggerEnter2D(Collider2D triggerObject)
     {
         if (triggerObject.gameObject.CompareTag("Hitbox"))

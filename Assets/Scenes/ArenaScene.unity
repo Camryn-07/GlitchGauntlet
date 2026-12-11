@@ -142859,7 +142859,7 @@ PrefabInstance:
       objectReference: {fileID: 1284423370}
     - target: {fileID: 1778285746443037331, guid: 3b75f9cab6843c348826dd4d19b2f689, type: 3}
       propertyPath: scoreLost
-      value: -100
+      value: -25
       objectReference: {fileID: 0}
     - target: {fileID: 1778285746443037331, guid: 3b75f9cab6843c348826dd4d19b2f689, type: 3}
       propertyPath: spriteFlashPlayer
@@ -143467,6 +143467,10 @@ PrefabInstance:
       propertyPath: m_Controller
       value: 
       objectReference: {fileID: 9100000, guid: b77a88d6523707e42960a36516637e02, type: 2}
+    - target: {fileID: 1778285746443037331, guid: 3b75f9cab6843c348826dd4d19b2f689, type: 3}
+      propertyPath: scoreLost
+      value: -25
+      objectReference: {fileID: 0}
     - target: {fileID: 1778285746443037331, guid: 3b75f9cab6843c348826dd4d19b2f689, type: 3}
       propertyPath: targetTeam
       value: 2
