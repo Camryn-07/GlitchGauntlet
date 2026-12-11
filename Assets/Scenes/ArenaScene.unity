@@ -160079,6 +160079,10 @@ PrefabInstance:
       value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 999287141096145885, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 999287141096145885, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
@@ -160114,9 +160118,17 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1498361114864863688, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1504516063938451459, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_Layer
       value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2036994722973152439, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2128242392902798161, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_fontAsset
@@ -160213,6 +160225,10 @@ PrefabInstance:
     - target: {fileID: 3109645718451215082, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_Layer
       value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3692044729295062197, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3692044729295062197, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_IsActive
@@ -160450,6 +160466,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7307036836848150006, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7695035965613253873, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7911172413654035706, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
