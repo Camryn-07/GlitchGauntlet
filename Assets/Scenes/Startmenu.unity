@@ -211,6 +211,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: InactivityTracker
       objectReference: {fileID: 0}
+    - target: {fileID: 6200564908376732258, guid: 5ecd9163a14fe1d438f435a632f7515f, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1705,7 +1709,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a1503df38b2f9504ab1be7d836bf1aea, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
-  audioSource: {fileID: 1311998985}
 --- !u!1 &1330659746
 GameObject:
   m_ObjectHideFlags: 0
