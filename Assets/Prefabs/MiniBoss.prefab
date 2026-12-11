@@ -331,8 +331,8 @@ MonoBehaviour:
   canTakeDamage: 1
   inIFrames: 0
   isStunned: 0
-  healthValue: 10
-  maxHealthValue: 10
+  healthValue: 15
+  maxHealthValue: 15
   stunTimer: 0
   iFramesTimer: 0
   myRb: {fileID: 1825561567024478892}
@@ -387,7 +387,6 @@ MonoBehaviour:
   animator: {fileID: 5286672847915486192}
   isBug: 0
   biteDistance: 0
-  hoverRemote: {fileID: 4622772458905196032}
 --- !u!195 &-2110219057814122727
 NavMeshAgent:
   m_ObjectHideFlags: 0
