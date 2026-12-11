@@ -185,6 +185,16 @@
                     "interactions": "",
                     "initialStateCheck": false,
                     "priority": 0
+                },
+                {
+                    "name": "ForceQuit",
+                    "type": "Button",
+                    "id": "4a852c2e-e879-4251-aed8-a38c8795990c",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
                 }
             ],
             "bindings": [
@@ -889,6 +899,17 @@
                     "processors": "",
                     "groups": "",
                     "action": "ClickCursor",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "3a0533ec-9d62-4db0-b580-36cc6d8c0e52",
+                    "path": "<Keyboard>/tab",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "ForceQuit",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

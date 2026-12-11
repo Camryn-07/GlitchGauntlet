@@ -7,10 +7,18 @@ public class goToScene : MonoBehaviour
     [SerializeField] private int sceneNum;
     [SerializeField] private Canvas canvas;
     private InputAction pause;
+    private InputAction quit;
     private void Start()
     {
         pause = InputSystem.actions.FindAction("Pause");
         pause.performed += Pause_performed;
+        quit = InputSystem.actions.FindAction("ForceQuit");
+        quit.performed += Quit_performed; ;
+    }
+
+    private void Quit_performed(InputAction.CallbackContext obj)
+    {
+        Application.Quit();
     }
 
     private void Pause_performed(InputAction.CallbackContext obj)
