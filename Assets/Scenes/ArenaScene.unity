@@ -160034,6 +160034,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 4389211711638334514, guid: f2aeca78ee586a940a1560a2ef0ae3e6, type: 3}
+    - target: {fileID: 423917533694541838, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 522045013383162141, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_SizeDelta.x
       value: 608.275
@@ -160087,6 +160091,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1046518504637408278, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1046518504637408278, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
@@ -160114,6 +160122,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -80
       objectReference: {fileID: 0}
+    - target: {fileID: 1453470523962028755, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1494168794768768929, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -160124,7 +160136,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1504516063938451459, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_Layer
-      value: 5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2036994722973152439, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_Layer
@@ -160188,7 +160200,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2452703641778456775, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_Layer
-      value: 5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2452703641778456775, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_TagString
@@ -160220,11 +160232,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2827787997492157337, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_Layer
-      value: 5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3109645718451215082, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_Layer
-      value: 5
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3264816911614449511, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3479397254345700513, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3573821709222726868, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3692044729295062197, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_Layer
@@ -160238,6 +160262,14 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 4389211711638334514, guid: f2aeca78ee586a940a1560a2ef0ae3e6, type: 3}
+    - target: {fileID: 4184136344246468604, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4214686711844235642, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4232192920775348094, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: scoreP1
       value: 0
@@ -160285,6 +160317,10 @@ PrefabInstance:
     - target: {fileID: 4687919340211077933, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_hasFontAssetChanged
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4718401716941565640, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 4798862471735722527, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_text
@@ -160355,12 +160391,16 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5386543170784916252, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5386543170784916252, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5807931356543218664, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_Layer
-      value: 5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5807931356543218664, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_TagString
@@ -160420,6 +160460,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 65
       objectReference: {fileID: 0}
+    - target: {fileID: 6183661410518758103, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6356165505671093191, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6434306390857229478, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: Loop
       value: 1
@@ -160465,14 +160513,30 @@ PrefabInstance:
       value: 65
       objectReference: {fileID: 0}
     - target: {fileID: 7307036836848150006, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7307036836848150006, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7617474541096242915, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7695035965613253873, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7791879883003040638, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7911172413654035706, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7948337138331805477, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_Layer
       value: 5
       objectReference: {fileID: 0}
@@ -160512,6 +160576,10 @@ PrefabInstance:
       propertyPath: m_fontSize
       value: 30
       objectReference: {fileID: 0}
+    - target: {fileID: 8546930479597636826, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 8587176003961707754, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_SizeDelta.x
       value: 50
@@ -160540,6 +160608,10 @@ PrefabInstance:
       propertyPath: m_hasFontAssetChanged
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8685552912629119058, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8720515564705708673, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_SizeDelta.x
       value: 20
@@ -160558,7 +160630,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8721218158498881217, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_Layer
-      value: 5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8777638208622715122, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_fontAsset
@@ -160595,6 +160667,10 @@ PrefabInstance:
     - target: {fileID: 9007207404193490458, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_Name
       value: TimeandScoreStuff
+      objectReference: {fileID: 0}
+    - target: {fileID: 9007207404193490458, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
+      propertyPath: m_Layer
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 9178756581336731778, guid: 8300774c7ed5ed5449d43f9bb38e67fa, type: 3}
       propertyPath: m_LocalPosition.x

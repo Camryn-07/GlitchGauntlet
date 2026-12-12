@@ -56,6 +56,7 @@ MonoBehaviour:
   P1ScoreText: {fileID: 639564001646709326}
   P2ScoreText: {fileID: 4340360422010200790}
   countdown: 60
+  bossSpawnTime: 0
   countdownText: {fileID: 7316361268263952491}
   Boss: {fileID: 7376751030278011151, guid: 58378ce364fa5434bbe608232b42ed7d, type: 3}
   bossSpawn: 0
@@ -66,6 +67,10 @@ MonoBehaviour:
   controlsP2: {fileID: 3866557513097908665}
   quit: {fileID: 8321204522306315028}
   resrart: {fileID: 5591274111044920444}
+  player1Camera: {fileID: 0}
+  player2Camera: {fileID: 0}
+  bossCamera: {fileID: 0}
+  bossWall: {fileID: 0}
 --- !u!1 &592292398818110483
 GameObject:
   m_ObjectHideFlags: 0
